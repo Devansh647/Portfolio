@@ -26,8 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth ">
-      <body className={`${outfit.variable} ${ovo.variable} antialiased leading-8 overflow-x-hidden dark:bg-[#11001f] dark:text-white`}>
+    <html lang="en" className="scroll-smooth   ">
+      <body className={`${outfit.variable} ${ovo.variable} antialiased leading-8 overflow-x-hidden `}>
         {children}
       </body>
     </html>

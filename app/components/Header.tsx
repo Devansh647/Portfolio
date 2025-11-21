@@ -1,10 +1,8 @@
 import React from 'react'
 import Image from 'next/image'
 import {assets} from '@/assets/assets'
-interface HeaderProps {
-  isDarkMode: boolean;
-}
-const Header : React.FC<HeaderProps> = ({ isDarkMode }) => {
+
+const Header = () => {
     return (
         <div  id='home' className='w-11/12 max-w-3xl  text-center mx-auto  h-screen  flex flex-col items-center justify-center gap-4'>
                 <div>
